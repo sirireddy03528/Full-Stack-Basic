@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Intern Dashboard</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div id="login">
+  <h2>Login / Signup (Dummy)</h2>
+  <input type="text" id="usernameInput" placeholder="Enter your name" />
+  <button onclick="login()">Login</button>
+</div>
+
+<nav id="nav" style="display:none;">
+  <button onclick="showSection('dashboard')">Dashboard</button>
+  <button onclick="showSection('leaderboard')">Leaderboard</button>
+  <button onclick="logout()" style="float:right;">Logout</button>
+</nav>
+
+<div id="dashboard">
+  <h1>Welcome, <span id="userName"></span>!</h1>
+  <p><strong>Referral Code:</strong> <span id="referralCode"></span></p>
+  <p><strong>Total Donations Raised:</strong> $<span id="totalDonations"></span></p>
+  <h2>Rewards / Unlockables</h2>
+  <ul id="rewardsList"></ul>
+</div>
+
+<div id="leaderboard">
+  <h2>Leaderboard</h2>
+  <table>
+    <thead>
+      <tr><th>Name</th><th>Donations</th></tr>
+    </thead>
+    <tbody id="leaderboardBody"></tbody>
+  </table>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
